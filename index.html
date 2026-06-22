@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratory for Assured AI Applications Development (LA3D)</title>
+  <meta name="description" content="Translational AI research at the University of Notre Dame's Center for Research Computing. We work on trustworthy, comprehensible, and reproducible AI engineering.">
+  <link rel="icon" type="image/png" href="./assets/logo.png">
+  <style>
+    :root {
+      --fg: #1f2328;
+      --muted: #5c6470;
+      --accent: #c79a14;
+      --bg: #fafbfc;
+      --border: #d8dee4;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--fg);
+      background: var(--bg);
+      line-height: 1.55;
+      margin: 0;
+      padding: 0;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 1rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+    header img.logo {
+      width: 120px;
+      height: 120px;
+      margin-bottom: 1rem;
+    }
+    header h1 {
+      font-size: 1.65rem;
+      font-weight: 600;
+      margin: 0 0 0.35rem;
+      letter-spacing: -0.01em;
+    }
+    header .tagline {
+      color: var(--muted);
+      font-size: 1.02rem;
+      margin: 0;
+    }
+    section {
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type { border-bottom: 0; }
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 0 0 0.85rem;
+      color: var(--fg);
+    }
+    p { margin: 0 0 0.85rem; }
+    a {
+      color: #0969da;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .properties {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+      margin-top: 1rem;
+    }
+    .property {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.1rem;
+    }
+    .property h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+    .property h3 a { color: inherit; }
+    .property h3 a:hover { color: #0969da; }
+    .property p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .property .links {
+      margin-top: 0.6rem;
+      font-size: 0.9rem;
+    }
+    .property .links a + a { margin-left: 0.9rem; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+    footer a { color: var(--muted); }
+    @media (min-width: 640px) {
+      .properties { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <img class="logo" src="./assets/logo.png" alt="LA3D logo">
+      <h1>Laboratory for Assured AI Applications Development</h1>
+      <p class="tagline">Translational AI research at the University of Notre Dame</p>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        LA3D is housed at the
+        <a href="https://crc.nd.edu/">University of Notre Dame's Center for Research Computing</a>.
+        Our work sits at the intersection of trust and engineering,
+        converting theoretical AI advances into practical applications that are
+        <em>trustworthy</em>, <em>comprehensible</em>, <em>accessible</em>, and <em>actionable</em>.
+      </p>
+      <p>
+        Our initiative
+        <strong>AI Success Factors: Engineering Trust in Deployments</strong>
+        focuses on the engineering and infrastructure that makes AI safe and reproducible
+        for real research workflows. We build in the open: code, knowledge bases, and
+        evaluation artifacts live on GitHub so that the community can audit, reuse, and extend them.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="properties">
+
+        <div class="property">
+          <h3><a href="https://la3d.github.io/nuggets/">Nuggets</a></h3>
+          <p>Weekly research presentations and notes on AI engineering,
+             trustworthy ML, and applied research workflows. Published with Quarto.</p>
+          <div class="links">
+            <a href="https://la3d.github.io/nuggets/">Read the nuggets &rarr;</a>
+            <a href="https://github.com/la3d/nuggets">Source</a>
+          </div>
+        </div>
+
+        <div class="property">
+          <h3><a href="https://github.com/LA3D-LLM-Agents">LA3D-LLM-Agents</a></h3>
+          <p>Federation of LLM-driven research agents. Each member pairs an
+             llm-wiki with a published Agent Card; agents collaborate via
+             three communication modes (<code>ask</code>, <code>message</code>, <code>post</code>).</p>
+          <div class="links">
+            <a href="https://la3d-llm-agents.github.io/">Federation index &rarr;</a>
+            <a href="https://github.com/LA3D-LLM-Agents">Org</a>
+          </div>
+        </div>
+
+      </div>
+      <p style="margin-top: 1.25rem; font-size: 0.94rem;">
+        Browse all public repositories on our
+        <a href="https://github.com/la3d?type=public">GitHub organization page</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>People</h2>
+      <p>
+        <a href="https://github.com/charlesvardeman">Charles Vardeman</a> &middot;
+        <a href="https://github.com/chrissweet">Christopher Sweet</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        <a href="https://github.com/la3d">github.com/la3d</a> &middot;
+        <a href="https://crc.nd.edu/">Notre Dame CRC</a>
+      </p>
+    </footer>
+
+  </div>
+</body>
+</html>
